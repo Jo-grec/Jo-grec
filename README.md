@@ -1,9 +1,9 @@
-![Eloj — developer portfolio banner](./assets/banner.svg)
+![Eloj — developer portfolio banner](/banner.svg)
 
 <table>
   <tr>
     <td width="130" align="center">
-      <img src="./assets/avatar.png" width="110" alt="Eloj's block-style avatar" />
+      <img src="/avatar.png" width="110" alt="Eloj's block-style avatar" />
     </td>
     <td>
       <h2>Joelmar D. Grecia</h2>
