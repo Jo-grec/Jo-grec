@@ -32,8 +32,6 @@ I build web and mobile applications and explore how AI can support practical sys
 | **[VEC-PRO](https://vecprolanding.vercel.app/)** | Mosquito breeding-site reporting and surveillance through mobile and web applications. |
 | **[Klaro](https://klaro-chatbot.vercel.app/)** | Conversational AI for assessing suspicious online interactions and reviewing reports. |
 | **ResQ-PH** | Autonomous post-disaster surveillance concept combining computer vision and responder monitoring. |
-| **[Amogus](https://amogus-nlp.vercel.app/)** | A real-time social-deduction game with timed responses and semantic analysis. |
-| **[Memowee](https://memowee.vercel.app/)** | A camera-based face-identification prototype with registration and matching controls. |
 
 ## ▪ Developer journey
 
