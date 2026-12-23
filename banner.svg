@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Eloj developer banner">
+  <defs>
+    <pattern id="small" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+    <pattern id="large" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".09"/></pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#aaa" stroke-opacity=".22"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#393939"/><stop offset="1" stop-color="#171717"/></radialGradient>
+  </defs>
+  <rect width="960" height="240" rx="16" fill="#171717"/>
+  <rect x="1" y="1" width="958" height="238" rx="15" fill="url(#small)"/>
+  <rect x="1" y="1" width="958" height="238" rx="15" fill="url(#large)"/>
+  <rect x="672" y="32" width="32" height="32" fill="#fff" opacity=".035"/><rect x="320" y="64" width="32" height="32" fill="#fff" opacity=".035"/><rect x="448" y="64" width="32" height="32" fill="#fff" opacity=".035"/><rect x="512" y="64" width="32" height="32" fill="#fff" opacity=".035"/><rect x="256" y="96" width="32" height="32" fill="#fff" opacity=".035"/><rect x="512" y="96" width="32" height="32" fill="#fff" opacity=".035"/><rect x="0" y="128" width="32" height="32" fill="#fff" opacity=".035"/><rect x="128" y="128" width="32" height="32" fill="#fff" opacity=".035"/><rect x="192" y="160" width="32" height="32" fill="#fff" opacity=".035"/><rect x="256" y="160" width="32" height="32" fill="#fff" opacity=".035"/><rect x="0" y="192" width="32" height="32" fill="#fff" opacity=".035"/><rect x="96" y="192" width="32" height="32" fill="#fff" opacity=".035"/><rect x="352" y="192" width="32" height="32" fill="#fff" opacity=".035"/><rect x="480" y="192" width="32" height="32" fill="#fff" opacity=".035"/><rect x="608" y="192" width="32" height="32" fill="#fff" opacity=".035"/><rect x="640" y="192" width="32" height="32" fill="#fff" opacity=".035"/>
+  <g fill="#ededed">
+    <path d="M70 57h44v12H84v12h25v12H84v15h30v12H70z M122 57h15v50h27v13h-42z M175 57h43l7 7v49l-7 7h-43l-7-7V64z M184 70v37h25V70z M242 57h16v55l-8 8h-29v-14h21z M269 105h15v15h-15z" fill-rule="evenodd"/>
+    <text x="71" y="159" font-family="monospace" font-size="15" letter-spacing="3" fill="#b4b4b4">SOFTWARE DEVELOPER</text>
+    <text x="71" y="188" font-family="monospace" font-size="12" letter-spacing="2" fill="#929292">WEB / MOBILE / AI</text>
+  </g>
+  <g transform="translate(685 35)" stroke="#c3c3c3" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M0 47 82 4l82 43-82 44z" fill="#353535"/>
+    <path d="M0 47v78l82 44V91z" fill="#242424"/>
+    <path d="M82 91v78l82-44V47z" fill="#303030"/>
+    <path d="M82 91v78l82-44V47z" fill="url(#hatch)"/>
+    <path d="m27 33 82 44M55 19l82 44M27 62v78m27-64v78m55-78v79m28-94v79M27 62l82-44M54 77l82-44" fill="none" stroke-opacity=".55"/>
+  </g>
+  <rect x=".75" y=".75" width="958.5" height="238.5" rx="15" fill="none" stroke="#454545" stroke-width="1.5"/>
+</svg>
